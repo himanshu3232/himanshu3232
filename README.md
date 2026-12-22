@@ -7,7 +7,6 @@ Software Engineer focused on building production **Voice AI**, **Agentic Workflo
 - 🔭 I’m currently building enterprise **Voice AI & Agentic Systems** at **Capgemini**
 - 🌱 I’m currently sharpening **System Design**, and **Applied AI (RAG & Evals)**
 - 👯 I’m looking to collaborate on **Python backends, agentic AI tools, and open-source projects**
-- 💬 Ask me about **Python, GCP, LangGraph, Google ADK, Dialogflow CX, or Java DSA**
 - 📫 How to reach me: [himanshu2000ranjan@gmail.com](mailto:himanshu2000ranjan@gmail.com)
 - ⚡ Fun fact: I like to learn Japanese and Quantum Physics in my free time 
 
